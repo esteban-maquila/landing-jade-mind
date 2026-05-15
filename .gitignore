@@ -1,0 +1,18 @@
+# Backup original bundle (no se publica)
+JadeMind Portafolio.html
+
+# Screenshots de prueba
+_shot_*.png
+Screenshot_*.png
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Node temp (si llegas a instalar herramientas locales)
+node_modules/
+package-lock.json
+package.json
