@@ -919,7 +919,7 @@ Object.assign(window, {
 // Formación: pago único independiente del paquete.
 
 // ───── PLACEHOLDERS PARAMETRIZABLES ─────
-const VARIABLE_NUMERO_WHATSAPP = '573000000000'; // sin "+" ni espacios; reemplazar
+const VARIABLE_NUMERO_WHATSAPP = '573043263735'; // sin "+" ni espacios; reemplazar
 const VARIABLE_EMAIL_DESTINO = 'cotizaciones@jademind.co';
 const VARIABLE_LOGO_URL = typeof window !== 'undefined' && window.__resources && window.__resources.logoMark || 'assets/jademind-mark.png';
 const IVA_RATE = 0.19; // 19% IVA Colombia
